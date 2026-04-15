@@ -1,0 +1,157 @@
+html, body {
+	background-image:url("tloKloc.png");
+	background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+	color: #000;
+	margin: 0;
+	padding: 0;
+	width: 100%;
+	font-size:20px;
+}
+nav{	
+	width:15%; 
+	float:right; 
+	padding:10px; 
+	overflow:hidden; 
+	padding:0 0 0 0px;
+	font-size: 20px;
+	background: rgba(220, 220, 220, 0.6);
+}
+nav ul > li:hover  {
+   background-color: #C0C0C0;
+}
+nav ul > li:hover > a	{
+	color: #002080;
+}
+nav ul li a.active {
+ text-shadow: 1px 1px #101010;
+}
+nav ul li {
+	list-style-type:none;
+	line-height: 1.4;
+	padding:0 0 0 10px;
+}
+#dialog{
+	display:none;
+	background-color:black;
+	color: white;
+	font-size:30px;
+	padding:10%;
+}
+
+.toggler {
+	text-align:center;
+    width: 500px;
+    height: 200px;
+  }
+  #button {
+    padding: .5em 1em;
+    text-decoration: none;
+  }
+  #button1 {
+    padding: .5em 1em;
+    text-decoration: none;
+  }
+  #effect {
+    display:none;
+    width: 240px;
+    height: 170px;
+    padding: 0.4em;
+  }
+	#effect1 {
+    display:none;
+    width: 240px;
+    height: 170px;
+    padding: 0.4em;
+  }
+  
+.Animacja{
+	margin: 20px;
+    width: 80%;
+    height: 100px;
+    background: #DCDCDC;
+	padding:1%; 
+	overflow:hidden;
+    position: relative;
+    animation: mymove 5s;
+	text-align: center;
+}
+@keyframes mymove {
+	100% {top: 0px; background: #DCDCDC; width: 80%;}
+	0%   {top: 0px; background: #DCDCDC; width: 10%;}
+}
+.wielkieI{
+float:left;
+margin:20px;
+}
+.tekstG {
+	margin:20px;
+	width:80%; 
+	background: #DCDCDC;  
+	padding:1%; 
+	overflow:hidden;
+}
+#tytul{
+font-family: "Lucida Console", "Courier New", monospace;
+}
+.output {
+  overflow: scroll;
+  margin: 1rem 0;
+  height: 100px;
+}	
+#jav{
+	display:none;
+}
+.SLICK{
+	text-align:center;
+	padding:10px;
+}
+footer { 
+	height:20px;
+	background:grey;
+	color:#FFF;
+	text-align:center;
+	margin-top:40px;
+	padding:15px;
+	font-family: "Lucida Console", "Courier New", monospace;
+	font-size: 20px;
+}
+header { 	
+	background: #DCDCDC; 
+	margin: 10px 0px 10px 0px;
+	font-size: 70px;
+	text-align: center;
+}
+header::first-letter{
+	font-size: 140px;	
+}
+table, th, td {
+	margin:20px;
+    border:1px solid black;
+    background: #DCDCDC;
+	text-align: center;
+}
+div.gallery {
+  margin: 5px;
+  border: 1px solid #ccc;
+  float: left;
+  width: 180px;
+  background: white;
+}
+div.gallery:hover {
+  border: 1px solid #777;
+}
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+@media only screen and (max-width: 900px) {
+   nav {width:88%; position:absolute;}
+   nav ul li {display: inline;font-size:20px;}
+   .tekstG {width: 98%;position:relative; top: 30px;margin-top:5%;}
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE HTML>
+
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> strona glowna </title>
+<link rel="Stylesheet" type="text/css" href="style.css">
+
+</head>
+<body>
+<header id="tytul">
+<h2><i>Moje hobby LEGO</i></h2>
+</header>
+<nav>
+<ul>
+<li><a href="index.html">strona glowna</a></li>
+<li><a href="strona2.html">moja kolekcja</a></li>
+<li><a href="strona3.html">od czego zaczac</a></li>
+<li><a href="strona4.html">historia</a></li>
+</ul>
+</nav>
+<br/>
+<div class ="tekstG">
+<div class="wielkieI">
+<svg width="40" height="40">
+   <circle cx="20" cy="20" r="15" stroke="black" stroke-width="8" fill="white" />
+</svg> 
+<br/>
+<svg width="40" height="70">
+  <rect width="40" height="70" stroke="black" stroke-width="16" fill="white"/>
+</svg>
+</div>
+<br/>
+<p> stotną częścią życia jest dzieciństwo, które wpływa na to jakimi ludźmi się staniemy. To czym się interesujemy i bawimy w dzieciństwie jest pierwszym
+sposobem na naukę i rozwój. Klocki Lego są świetnym sposobem na naukę cierpliwości i dokładności, jednocześnie uwalniając wyobraźnię i pozwalając na wybranie
+wielu dróg do rozwoju. Wielu ludzi swoją pasję z dzieciństwa stara się kultywować w dorosłym życiu, doceniając wagę plastikowych klocków w ich dojrzewaniu. 
+Jedni dalej kupują zestawy Lego, by się nimi bawić, inni stawiają je na półce, podziwiając kunszt profescjonalnych architektów, a jeszcze inni przekazują
+swoją pasję dalej, do swoich przyjaciół, znajomych i dzieci, dla których klocki są fajną i edukacyjną zabawką nie nudzącą się przez lata.</p>
+</div>
+<div id="jav" class="tekstG">
+<h3>CIEKAWOSTKI</h3>
+<div class="toggler">
+  <div id="effect">
+    <p>
+     już w 2020 roku ilość minifigurek lego przekroczyła liczbę 8 miliardów, sprawiając że jest ich na świecie więcej niż ludzi. 
+    </p>
+  </div>
+</div>
+<button id="button">pokaż ciekawostkę</button>
+<div class="toggler">
+  <div id="effect1">
+    <p>
+      lego jest oficjalnie największym producentem opon na świecie, oczywiście miniaturowych, ale ciągle opon.
+    </p>
+  </div>
+</div>
+<button id="button1">pokaż ciekawostkę</button>
+</div>
+
+<footer>
+krzysztof kaczmarek, HiH 2023
+</footer>
+<script src="wid.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+<script>
+  $( function() {
+    function runEffect() {
+	var options = {};
+      $( "#effect" ).toggle( "blind",options, 500);
+    };
+	function runEffect1() {
+	var options = {};
+      $( "#effect1" ).toggle( "blind",options, 500);
+    };
+    $( "#button" ).on( "click", function() {
+      runEffect();
+    });
+	$( "#button1" ).on( "click", function() {
+      runEffect1();
+    });
+  } );
+  </script>
+  
+</body>
+</html>

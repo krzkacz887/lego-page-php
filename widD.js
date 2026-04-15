@@ -1,0 +1,1 @@
+document.getElementById("dialog").style.display = "block";

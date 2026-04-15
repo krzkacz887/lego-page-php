@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> od czego zacząć </title>
+<link rel="Stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<header id="tytul">
+<h2><i>Od czego zacząć</i></h2>
+</header>
+<nav>
+<ul>
+<li><a href="index.html">strona glowna</a></li>
+<li><a href="strona2.html">moja kolekcja</a></li>
+<li><a href="strona3.html">od czego zaczac</a></li>
+<li><a href="strona4.html">historia</a></li>
+</ul>
+</nav>
+<br/>
+<div class ="Animacja">
+<p>LEGO to super zabawa dla każdego. W zależności od wieku jednak pewne zestawy będą do nas lepiej pasowały, warto więc 
+mierzyć siły na zamiary i podczas zakupów brać pod uwagę sugestie producenta. Oczywiście nie powinniśmy jednak się ograniczać
+i robić to na co mamy ochotę, bo nie jest powodem do wstydu bawić się w każdym wieku.</p>
+</div>
+<table style="width:80%">
+  <tr>
+    <th>wiek</th>
+    <th>najlepsze serie</th>
+  </tr>
+  <tr>
+    <td>0-3</td>
+    <td>DUPLO</td>
+  </tr>
+  <tr>
+    <td>4-8</td>
+    <td>classic</td>
+  </tr>
+  <tr>
+    <td>9-13</td>
+    <td>creator, star wars</td>
+  </tr>
+  <tr>
+    <td>14+</td>
+    <td>ideas, technic, mindstorms</td>
+  </tr>
+</table>
+<div class ="Animacja">
+<p>klocki LEGO to niemal nieograniczone możliwości tworzenia i z odrobiną wyobraźni możemy dobrze wykorzystać cokolwiek nam wpadnie
+ w ręce. By znaleźć interesujące nas zestawy warto odwiedzić stronę <a href="https://www.lego.com/pl-pl" target="_blank">oficjalny sklep lego</a>, jednak nie zawsze
+ warto tam kupować, gdyż najzwyczajniej w świecie prawie wszędzie indziej jest taniej ;)</p>
+</div>
+<div id="jav" class ="tekstG">
+<button id="find-me">znajdź najbliższy sklep LEGO</button><br/>
+<p id="status"></p>
+<a id="map-link" href="https://www.google.com/maps/search/?api=1&query=sklep+lego" target="_blank"></a>
+</div>
+<div class="tekstG">
+<p>Czy chesz dołączy do naszej grupy budowniczych? zapisz się wypełniając formularz</p>
+<form action="odbierz.php"  method="post">
+				<label for="imie">Imie</label>
+				<input type="text" id="imie" name="imie">
+				<br>
+				<label for="nazwisko">Nazwisko</label>
+				<input type="text" id="nazwisko" name="nazwisko">
+				<br>
+				<label for="M">płeć: M</label>
+				<input type="radio" id="M" name="plec" checked>
+				<label for="K">K</label>
+				<input type="radio" id="K" name="plec">
+				<br>
+				czy jesteś pełnoletni? 
+				<label for="wiek">tak</label>
+				<input type="checkbox" id="wiek" name="wiek">
+				<br>
+				jakie serie lego lubisz? 
+				<label for="sw">star wars</label>
+				<input type="checkbox" id="sw" name="sw">
+				<label for="cy">city</label>
+				<input type="checkbox" id="cy" name="cy">
+				<label for="th">technic</label>
+				<input type="checkbox" id="th" name="th">
+				<br>
+				<label for="skill">jak oceniasz swoje umiejętności budownicze?</label>
+				<input type="range" id="skill" name="skill" min="0" max="50">
+				<br>
+				w jakim jesteś wieku?
+				<select>
+				<option value="6">0-6</option>
+				<option value="13">7-13</option>
+				<option value="18">13-18</option>
+				<option value="20">18+</option>
+				</select>
+				<br>	
+				<input type="submit" value="Wyślij">
+				<input type="reset" value="zresetuj">
+</form>
+</div>
+<a href="#top" style="background:#DCDCDC;">skocz do góry strony</a>
+
+
+<div id="dialog">
+  <p>jeśli twoja strona nie jest na <i>https</i> to lokalizacja nie zadziała</p>
+</div>
+
+
+<footer>
+krzysztof kaczmarek, HiH 2023
+</footer>
+<script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+  <script>
+  $( function() {
+    $( "#dialog" ).dialog();
+  } );
+  </script>
+<script src="wid.js"></script>
+<script src="widD.js"></script>
+<script src="tekstdoformsa.js"></script>
+<script src="mapa.js"></script>
+</body>
+</html>

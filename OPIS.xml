@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hipertext xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="SCHEMA.xsd">
+    <wprowadzenie>
+        stotną częścią życia jest dzieciństwo, które wpływa na to jakimi ludźmi się staniemy. To czym się interesujemy i bawimy w dzieciństwie jest pierwszym
+        sposobem na naukę i rozwój. Klocki Lego są świetnym sposobem na naukę cierpliwości i dokładności, jednocześnie uwalniając wyobraźnię i pozwalając na wybranie
+        wielu dróg do rozwoju. Wielu ludzi swoją pasję z dzieciństwa stara się kultywować w dorosłym życiu, doceniając wagę plastikowych klocków w ich dojrzewaniu. 
+        Jedni dalej kupują zestawy Lego, by się nimi bawić, inni stawiają je na półce, podziwiając kunszt profescjonalnych architektów, a jeszcze inni przekazują
+        swoją pasję dalej, do swoich przyjaciół, znajomych i dzieci, dla których klocki są fajną i edukacyjną zabawką nie nudzącą się przez lata.
+    </wprowadzenie>
+    <budowniczowie>
+        <budowniczy>
+            <imie>Jan</imie>
+            <nazwisko>Kowalski</nazwisko>
+            <wiek>28</wiek>
+            <opis>
+            pan Jan buduje z klocków lego od 2 roku życia i każdą wolną chwile spędza na patrzenie na swoją ukochaną kolekcję.
+            Jego ulubioną serią jest lego city, bo jak sam mówi niezwykle realistycznie obrazują one życie w metropolii stworzonej
+            z plastiku
+            </opis>
+        </budowniczy>
+        <budowniczy>
+            <imie>Ryszard</imie>
+            <nazwisko>Bok</nazwisko>
+            <wiek>45</wiek>
+            <opis>
+            Ryszard jest bardzo zapalonym architektem, zależy mu na dokładności i wytrzymałości jego budowli. Dlatego używa, 
+            choć jest to kontrowersyjne w społeczności kleju podczas składania klocków. Każde odłożone pieniądze wydaje on na 
+            nowe zestawy, co spodowało rozwód z żoną niecały rok temu, jednak jak mówi Rysiek, woli on zabawki dla dzieci niż 
+            kontakt z bezduszną kobietą próbującą mu je odebrać.
+            </opis>
+        </budowniczy>
+        <budowniczy>
+            <imie>Maciej</imie>
+            <nazwisko>Toczek</nazwisko>
+            <wiek>1</wiek>
+            <opis>
+            Maciuś został zapisany do grupy przez rodziców i przez jego wiek mamy z nim trudną komunikacje. Na spotkaniach pojawia
+            się rzadko, a gdy już jest to płacze przez większość czasu. Widać jednak w nim młodego budowniczego, gdyż każdą wolną
+            chwile poświęca na zabawe klockami duplo, które regularnie dostaje od rodziców.
+            </opis>
+        </budowniczy>
+    </budowniczowie>
+    <galeria>
+        <zdjecie>
+            <img source="zdj1.jpg">zdj1</img>
+            <opisZdj>statek Phantom</opisZdj>
+        </zdjecie>
+        <zdjecie>
+            <img source="zdj2.jpg">zdj2</img>
+            <opisZdj>kanonierka wookiech</opisZdj>
+        </zdjecie>
+        <zdjecie>
+            <img source="zdj3.jpg">zdj3</img>
+            <opisZdj>statek strażników galaktyki</opisZdj>
+        </zdjecie>
+        <zdjecie>
+            <img source="zdj4.jpg">zdj4</img>
+            <opisZdj>sczołg imperialny</opisZdj>
+        </zdjecie>
+        <zdjecie>
+            <img source="zdj5.jpg">zdj5</img>
+            <opisZdj>Darth Vader</opisZdj>
+        </zdjecie>
+        <zdjecie>
+            <img source="zdj6.jpg">zdj6</img>
+            <opisZdj>sala tronowa</opisZdj>
+        </zdjecie>
+    </galeria>
+    <podpowiedzi>
+        <tekst1>
+        LEGO to super zabawa dla każdego. W zależności od wieku jednak pewne zestawy będą do nas lepiej pasowały, 
+        warto więc mierzyć siły na zamiary i podczas zakupów brać pod uwagę sugestie producenta. Oczywiście nie 
+        powinniśmy jednak się ograniczać i robić to na co mamy ochotę, bo nie jest powodem do wstydu bawić się w każdym wieku.
+        </tekst1>
+        <serie>
+            <przedzial>
+                <wiekZal>0-3</wiekZal> 
+                <seria>DUPLO</seria>
+            </przedzial>
+            <przedzial>
+                <wiekZal>4-8</wiekZal> 
+                <seria>classic</seria>
+            </przedzial>  
+            <przedzial>
+                <wiekZal>9-13</wiekZal> 
+                <seria>creator, star wars</seria>
+            </przedzial>
+            <przedzial>
+                <wiekZal>14+</wiekZal> 
+                <seria>ideas, technic, mindstorms</seria>
+            </przedzial>
+        </serie>
+        <tekst2>
+        klocki LEGO to niemal nieograniczone możliwości tworzenia i z odrobiną wyobraźni możemy dobrze wykorzystać cokolwiek 
+        nam wpadnie w ręce. By znaleźć interesujące nas zestawy warto odwiedzić stronę oficjalny sklep lego, jednak nie zawsze 
+        warto tam kupować, gdyż najzwyczajniej w świecie prawie wszędzie indziej jest taniej 
+        </tekst2>
+        <link source="https://www.lego.com/pl-pl">oficjalny sklep lego</link>
+    </podpowiedzi>  
+    <historia>
+        <tekst>
+        Klocki LEGO to jedna z najbardziej znanych zabawek na świecie. Historia tej firmy zaczęła się w Danii w roku 1932, kiedy Ole Kirk Christiansen założył przedsiębiorstwo produkujące zabawki. Pierwszym produktem firmy były drewniane klocki, które nazwano "Lego" – od duńskiego "leg godt," co oznacza "dobrze się bawić."
+
+        W 1949 roku, LEGO wprowadziło na rynek swoje pierwsze klocki plastikowe, które stały się znane jako "Automatic Binding Bricks." Natomiast w 1958 roku firma wprowadziła kształt, który jest bardziej zbliżony do współczesnych klocków LEGO, z możliwością łączenia klocków ze sobą za pomocą specjalnych wgłębień i wypustek.
+
+        W późniejszych latach LEGO ciągle rozwijało swoje zestawy tworząc unikatowe minifigurki, części elektryczne lub świecące w ciemności. Kolejnym przełomem w historii LEGO było nawiązanie współpracy z popularnymi licencjami filmowymi i postaciami, takimi jak LEGO Star Wars, LEGO Harry Potter i wiele innych. To pozwoliło na tworzenie zestawów bazujących na ulubionych filmach i książkach, co przyciągnęło uwagę zarówno dzieci, jak i dorosłych kolekcjonerów.
+
+        Obecnie klocki LEGO to nie tylko zabawka, ale również środek edukacyjny, narzędzie kreatywności oraz pasja. Firma cały czas rozwija swoją ofertę, wprowadzając nowe technologie, takie jak zestawy LEGO Powered Up, które integrują się z urządzeniami mobilnymi, programowalne zestawy zaopatrzone w zembatki i elementy mechaniczne oraz klocki produkowane z ekologicznych materiałów.
+
+        Historia klocków LEGO to historia kreatywności, innowacji i przekazywania zabawy z pokolenia na pokolenie. Dzięki swojej wszechstronności, te małe kolorowe klocki nadal cieszą się ogromnym zainteresowaniem i są symbolem długotrwałego sukcesu w świecie zabawek.
+        </tekst>
+        <wydarzenia>
+            <wydarzenie>1932-powstanie firmy</wydarzenie>
+            <wydarzenie>1958-Patent na klocki Lego</wydarzenie>
+            <wydarzenie>1978-pierwsze Minifigurki</wydarzenie>
+            <wydarzenie>2017-wprowadzenie Lego Boost</wydarzenie>
+        </wydarzenia>
+    </historia>
+    <ciekawostki>
+        <ciekawostka>
+        już w 2020 roku ilość minifigurek lego przekroczyła liczbę 8 miliardów, sprawiając że jest ich na świecie więcej niż ludzi.
+        </ciekawostka>
+        <ciekawostka>
+        lego jest oficjalnie największym producentem opon na świecie, oczywiście miniaturowych, ale ciągle opon.
+        </ciekawostka>
+    </ciekawostki>
+    <footer>
+		<imie>Krzysztof</imie>
+		<nazwisko>Kaczmarek</nazwisko>
+        <info>HiH 2023</info>
+	</footer>
+</hipertext>

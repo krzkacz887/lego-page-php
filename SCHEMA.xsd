@@ -1,0 +1,150 @@
+<?xml version="1.0"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+	<xs:simpleType name="krt">
+		<xs:restriction base="xs:string">
+			<xs:minLength value="1"/>
+			<xs:maxLength value="15"/>
+		</xs:restriction>
+	</xs:simpleType> 
+    <xs:simpleType name="dlg">
+		<xs:restriction base="xs:string">
+			<xs:minLength value="16"/>
+		</xs:restriction>
+	</xs:simpleType> 
+    <xs:simpleType name="opisK">
+		<xs:restriction base="xs:string">
+			<xs:minLength value="5"/>
+            <xs:maxLength value="100"/>
+		</xs:restriction>
+	</xs:simpleType> 
+    <xs:simpleType name="wiekT">
+        <xs:restriction base="xs:integer">
+        <xs:minInclusive value="0"/>
+        <xs:maxInclusive value="99"/>
+        </xs:restriction>
+    </xs:simpleType>   
+    <xs:simpleType name="daneN">
+        <xs:restriction base="krt">
+        <xs:pattern value="[A-Z][a-z]*"/>
+        </xs:restriction>
+    </xs:simpleType>  
+    <xs:simpleType name="wydarzenieT">
+        <xs:restriction base="opisK">
+        <xs:pattern value="[0-9]{4}[-][ a-zA-Z]*"/>
+        </xs:restriction>
+    </xs:simpleType> 
+
+    <xs:complexType name="footerTyp">
+        <xs:sequence>
+			<xs:group ref="nazwa"/>
+			<xs:element name="info" type="krt"/>
+		</xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="budowniczyTyp">
+            <xs:sequence>
+                <xs:group ref="nazwa"/>
+                <xs:element name="wiek" type="wiekT"/>
+                <xs:element name="opis" type="dlg"/>
+            </xs:sequence>
+    </xs:complexType>
+    <xs:complexType name="budowniczowieTyp">
+		<xs:sequence>
+			<xs:element name="budowniczy" type="budowniczyTyp" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>        
+
+    <xs:complexType name="zdjTyp">
+        <xs:sequence>
+            <xs:element ref="img"/>
+            <xs:element name="opisZdj" type="opisK"/>
+        </xs:sequence>
+    </xs:complexType>    
+    <xs:element name="galeria">
+        <xs:complexType>
+		<xs:choice minOccurs="1" maxOccurs="10">
+			<xs:element name="zdjecie" type="zdjTyp"/>
+		</xs:choice>
+        </xs:complexType>
+	</xs:element>     
+
+    <xs:complexType name="przedzialTyp">
+        <xs:sequence>
+            <xs:element name="wiekZal" type="krt"/>
+            <xs:element name="seria" type="opisK"/>
+        </xs:sequence>
+    </xs:complexType>
+    <xs:element name="serie">
+        <xs:complexType>
+        <xs:sequence>
+            <xs:element name="przedzial" type="przedzialTyp" maxOccurs="unbounded"/>
+        </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    <xs:element name="podpowiedzi">
+        <xs:complexType>
+        <xs:sequence>
+            <xs:element name="tekst1" type="dlg"/>
+            <xs:element ref="serie"/>
+            <xs:element name="tekst2" type="dlg"/>
+            <xs:element ref="link"/>
+        </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    
+    <xs:element name="wydarzenia">
+        <xs:complexType>
+        <xs:sequence>
+            <xs:element name="wydarzenie" type="wydarzenieT" maxOccurs="unbounded"/>
+        </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    <xs:complexType name="historiaTyp">
+        <xs:sequence>
+            <xs:element name="tekst" type="dlg"/>
+            <xs:element ref="wydarzenia"/>
+        </xs:sequence>
+    </xs:complexType>
+    
+    <xs:complexType name="ciekawostkiTyp">
+        <xs:sequence>
+            <xs:element name="ciekawostka" type="dlg" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+
+    <xs:complexType name="hipertextTyp">
+        <xs:sequence>
+            <xs:element name="wprowadzenie"/>
+            <xs:element name="budowniczowie" type="budowniczowieTyp"/>
+            <xs:element ref="galeria"/>
+            <xs:element ref="podpowiedzi"/>
+            <xs:element name="historia" type="historiaTyp"/>
+            <xs:element name="ciekawostki" type="ciekawostkiTyp"/>
+            <xs:element name="footer" type="footerTyp"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:element name="hipertext" type="hipertextTyp"/>
+
+    <xs:element name="img" type="adressType"/>
+    <xs:element name="link" type="adressType"/>
+
+    <xs:group name="nazwa">
+        <xs:sequence>
+            <xs:element name="imie" type="daneN"/>
+            <xs:element name="nazwisko" type="daneN"/>
+        </xs:sequence>
+    </xs:group>
+
+	<xs:complexType name="adressType">
+		<xs:simpleContent>
+			<xs:extension base="xs:string">
+				<xs:attribute name="source" type="xs:anyURI" use="required"/>
+			</xs:extension>
+		</xs:simpleContent>
+	</xs:complexType>
+
+</xs:schema>
